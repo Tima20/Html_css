@@ -1,0 +1,170 @@
+@font-face {
+    font-family: 'Myriad Pro';
+    src: url('D:\Projects\kppLaba1\KPP2\fonts\myriad-pro\MYRIADPRO-REGULAR.OTF') format('opentype');
+    font-weight: 400;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 1280px;
+    margin: 0 auto;
+    text-align: left;
+    position: relative;
+    font-family: 'Myriad Pro', sans-serif;
+}
+
+header {
+    background-color: #35444f;
+    padding: 0;
+}
+
+.head-log {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.logo {
+    font-size: 80px;
+    text-decoration: none;
+    color: black;
+}
+
+.top-menu {
+    text-align: center;
+}
+
+.top-menu a {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    margin-right: 15px;
+    padding: 20px 30px;
+    
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+}
+
+.top-menu a:hover {
+    background-color: #222f3a;
+    transition: background-color 0.3s ease;
+    border-left: 1px solid #818181;
+    border-right: 1px solid #818181;
+}
+
+.main-content {
+    padding-top: 40px;
+    min-height: 500px;
+}
+
+.sidebar {
+    display: inline-block;
+    width: 344px;
+    height: 399px;
+    vertical-align: top;
+    border: 1px solid #35444f;
+}
+
+.sidebar a {
+    display: block;
+    font-size: 27px;
+    color: #495863;
+    text-decoration: none;
+    padding: 24px 20px;
+}
+
+.sidebar a span {
+    display: inline-block;
+    transition: transform 0.3s ease; 
+}
+.sidebar a:hover {
+    background-color: #dbdbdb;
+    color: #000000;
+}
+
+.sidebar a:hover span {
+    transform: translateX(28px);
+}
+.content-box {
+    display: inline-block;
+    width: 900px;
+    padding-left: 40px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.image-container {
+    display: inline-block;
+    border: 1px solid #35444f;
+    width: 885px;
+    height: 529px;
+    padding: 75px;
+    overflow: hidden;
+}
+
+.image-container:hover img{
+    transition: transform 0.3s ease;
+    transform: scale(1.2);
+}
+
+#m {
+    color: #4bc9ff;
+}
+
+.image-container img {
+    width:320px;
+}
+
+.text-description-one {
+    font-size: 18px;
+    color: #2c2c2c;
+    text-align: left;
+    padding-left: 30px;
+    padding-right: 35px;
+    padding-bottom: 36px;
+    padding-top: 50px;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+}
+.text-description-two {
+    font-size: 18px;
+    color: #2c2c2c;
+    text-align: left;
+    padding-left: 30px;
+    padding-right: 35px;
+    padding-bottom: 50px;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+}
+
+footer {
+    background-color: #b4b7ba;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.footer-menu a {
+    display: inline-block;
+    color: black;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 28px;
+    float: left;
+}
+
+.footer-menu a:hover {
+    text-decoration: underline;
+    color: #3181a6;
+}
+
+#x {
+    display: inline-block;
+    font-size: 24px;
+}
