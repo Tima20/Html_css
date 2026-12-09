@@ -1,0 +1,218 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arimo', sans-serif;
+    background-color: #3a4965;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.pricing-table {
+    width: 1140px;
+    border-collapse: collapse;
+    text-align: center;
+    color: #484848;
+}
+
+.pricing-table th ~ th,
+.pricing-table td ~ td,
+.pricing-table .plan-price {
+    box-shadow: inset 7px 0 6px -6px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-table .plan-standard,
+.pricing-table .plan-price.one,
+.pricing-table tbody td:nth-child(2),
+.pricing-table tfoot td:nth-child(2) {
+    box-shadow: none;
+}
+
+.pricing-table .plan-intro,
+.pricing-table .feature-name {
+    box-shadow: inset -7px 0 6px -6px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-table .footer-contact {
+    box-shadow: inset -7px 0 6px -6px rgba(0, 0, 0, 0.3);
+}
+
+.plan-intro {
+    width: 310px;
+    height: 156px;
+    background-color: #fafafa;
+}
+
+.intro-sub {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #484848;
+    margin-bottom: 4px;
+}
+
+.intro-main {
+    display: block;
+    font-size: 30px;
+    font-weight: 700;
+    color: #484848;
+}
+
+.plan-header {
+    width: 277px;
+    height: 70px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.plan-standard {
+    background-color: #89c331;
+}
+
+.plan-ultimate {
+    background-color: #f04a56;
+    font-size: 30px;
+}
+
+.plan-premium {
+    background-color: #20807c;
+}
+
+.plan-price {
+    height: 86px;
+    background-color: #fafafa;
+}
+
+.price-box {
+    display: inline-flex;
+    justify-content: center;
+}
+
+.price-main {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1;
+    color: #484848;
+}
+
+.price-details {
+    display: flex;
+    flex-direction: column;
+    margin-left: 2px;
+    padding-top: 4px;
+}
+
+.price-cents {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    color: #484848;
+}
+
+.price-period {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #484848;
+}
+
+.feature-name svg {
+    display: inline-block;
+    vertical-align: middle;
+    width: 26px;
+    height: auto;
+    margin-right: 10px;
+    padding-bottom:3px;
+    fill: #848484;
+}
+
+.pricing-table tbody tr {
+    height: 69px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.pricing-table tbody tr:nth-child(1),
+.pricing-table tbody tr:nth-child(3),
+.pricing-table tbody tr:nth-child(5) {
+    background-color: #f2f2f2;
+}
+
+.pricing-table tbody tr:nth-child(2),
+.pricing-table tbody tr:nth-child(4),
+.pricing-table tbody tr:nth-child(6) {
+    background-color: #e3e3e3;
+}
+
+.pricing-table tfoot tr {
+    height: 110px;
+}
+
+.pricing-table tfoot td {
+    background-color: #eeeeee;
+}
+
+.pricing-table tfoot td.footer-contact {
+    background-color: #dddddd;
+}
+
+.btn {
+    display: inline-block;
+    width: 192px;
+    height: 49px;
+    line-height: 49px;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s
+}
+
+.btn-contact {
+    background-color: #484848;
+    border-bottom: 5px solid #404040;
+}
+
+.btn-standard {
+    background-color: #89c331;
+    border-bottom: 5px solid #79b027;
+}
+
+.btn-ultimate {
+    background-color: #f04a56;
+    border-bottom: 5px solid #df3a46;
+}
+
+.btn-premium {
+    background-color: #20807c;
+    border-bottom: 5px solid #16736f;
+}
+
+.btn-contact:hover {
+    background-color: #404040;
+    border-bottom: 5px solid #484848;
+}
+
+.btn-standard:hover {
+    background-color: #79b027;
+    border-bottom: 5px solid #89c331;
+}
+
+.btn-ultimate:hover {
+    background-color: #df3a46;
+    border-bottom: 5px solid #f04a56;
+}
+
+.btn-premium:hover {
+    background-color: #16736f;
+    border-bottom: 5px solid #20807c;
+}

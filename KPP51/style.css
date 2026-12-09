@@ -1,0 +1,191 @@
+@font-face {
+    font-family: 'Arimo';
+    src: url('fonts/ArimoBold/Arimo-Bold.eot');
+    src: url('fonts/ArimoBold/Arimo-Bold.eot?#iefix') format('embedded-opentype'),
+         url('fonts/ArimoBold/Arimo-Bold.woff2') format('woff2'),
+         url('fonts/ArimoBold/Arimo-Bold.woff') format('woff'),
+         url('fonts/ArimoBold/Arimo-Bold.ttf') format('truetype'),
+         url('fonts/ArimoBold/Arimo-Bold.svg#Arimo') format('svg');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Arimo';
+    src: url('fonts/ArimoRegular/Arimo-Regular.eot');
+    src: url('fonts/ArimoRegular/Arimo-Regular.eot?#iefix') format('embedded-opentype'),
+         url('fonts/ArimoRegular/Arimo-Regular.woff2') format('woff2'),
+         url('fonts/ArimoRegular/Arimo-Regular.woff') format('woff'),
+         url('fonts/ArimoRegular/Arimo-Regular.ttf') format('truetype'),
+         url('fonts/ArimoRegular/Arimo-Regular.svg#Arimo') format('svg');
+    font-weight: 400;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arimo', sans-serif;
+    background-color: #3a4965;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.pricing-table {
+    width: 1140px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    text-align: center;
+    text-transform: uppercase;
+    color: #484848;
+}
+
+.pricing-table th,
+.pricing-table td {
+    vertical-align: middle;
+}
+
+.pricing-table th:first-child {
+    width: 198px;
+}
+
+.pricing-table th,
+.pricing-table td {
+    box-shadow: inset 0 -6px 4px -6px rgba(0, 0, 0, 0.3);
+}
+.pricing-table thead tr {
+    height: 111px;
+}
+
+.plan-intro {
+    padding-top: 3px;
+    background-color: #fafafa;
+}
+
+.intro-sub {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.intro-main {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.feature-head {
+    font-size: 20px;
+    font-weight: 700;
+    padding-top: 6px;
+}
+
+.feature-head i {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 22px;
+    line-height: 1;
+    color: #848484;
+}
+
+.pricing-table .feature-head:nth-child(even),
+.pricing-table td:nth-child(even) {
+    background-color: #e3e3e3;
+}
+
+.pricing-table .feature-head:nth-child(odd),
+.pricing-table td:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+
+.pricing-table tbody tr {
+    height: 166px;
+}
+
+.pricing-table tbody tr:first-child {
+    height: 165px;
+}
+
+.pricing-table td {
+    padding-top: 3px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.plan {
+    padding-bottom: 2px;
+    color: #ffffff;
+}
+
+.plan-standard {
+    background-color: #89c331;
+}
+
+.plan-ultimate {
+    background-color: #f04a56;
+}
+
+.plan-premium {
+    background-color: #20807c;
+}
+
+.plan-name {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 14px;
+}
+
+.plan-price {
+    display: block;
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.price-main {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.price-cents {
+    font-size: 18px;
+    font-weight: 700;
+    vertical-align: 12px;
+    line-height: 0;
+}
+
+.price-period {
+    margin-left: 3px;
+    font-size: 14px;
+    font-weight: 700;
+    vertical-align: 6px;
+}
+
+.btn {
+    display: block;
+    width: 144px;
+    height: 41px;
+    margin: 0 auto;
+    line-height: 36px;
+    border-bottom: 5px solid #343434;
+    border-radius: 5px;
+    background-color: #414141;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #343434;
+    border-bottom-color: #414141;
+}
